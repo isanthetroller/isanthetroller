@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nexuscore.dev"><img src="https://img.shields.io/badge/Website-nexuscore.dev-6C63FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" /></a>
+  <a href="https://go-ontech.vercel.app/"><img src="https://img.shields.io/badge/Website-Go--on_Tech-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Go-on Tech" /></a>
   <a href="mailto:celestra.ethanmatthew@ncst.edu.ph"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/isanthetroller"><img src="https://img.shields.io/github/followers/isanthetroller?label=Followers&style=for-the-badge&color=1a1b27&logo=github" alt="Followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=isanthetroller&label=Profile+Views&color=6c63ff&style=for-the-badge" alt="Profile Views" />
@@ -32,6 +32,7 @@ I'm **Ethan**, a BSIT student at the **National College of Science and Technolog
 
 ### 🚀 Featured Work
 
+- [**Go-on Tech**](https://go-ontech.vercel.app/) — Modern Point of Sale (POS) platform & web presence.
 - [**pptx-viewer**](https://github.com/isanthetroller/pptx-viewer) — Interactive presentation viewer built with **Vue** and **Vite**.
 - **Academic & Campus Systems** *(Private)* — Full-stack enrollment, registrar, and multi-station campus management platforms.
 - **Desktop & Game Projects** *(Private)* — Ongoing work on incremental browser games, desktop automation, and Flutter apps.
