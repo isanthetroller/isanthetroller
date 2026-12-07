@@ -64,17 +64,21 @@ I'm **Ethan**, a BSIT student at the **National College of Science and Technolog
 
 ---
 
-### 📊 GitHub Metrics & Activity
+### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=isanthetroller&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
-</p>
-
-
-<p align="center">
-  <img src="github-metrics.svg" alt="Detailed GitHub Metrics" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=isanthetroller&theme=tokyonight" width="100%" alt="Profile Details" />
 </p>
 
 <p align="center">
-  <sub>Auto-updated every 12 hours via <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a></sub>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=isanthetroller&theme=tokyonight" width="49%" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=isanthetroller&theme=tokyonight&utcOffset=8" width="49%" alt="Productive Time (UTC+8)" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=isanthetroller&theme=tokyonight&hide_border=true&background=1A1B27&ring=6C63FF&fire=38BDF8&currStreakLabel=6C63FF&border_radius=10" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6c63ff,100:38bdf8&height=90&section=footer" width="100%" alt="Footer Banner" />
 </p>
