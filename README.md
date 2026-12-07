@@ -69,9 +69,6 @@ I'm **Ethan**, a BSIT student at the **National College of Science and Technolog
   <img src="https://streak-stats.demolab.com?user=isanthetroller&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=isanthetroller&theme=tokyo-night&bg_color=1a1b27&color=a9b1d6&line=6c63ff&point=38bdf8&area=true&hide_border=true" width="100%" alt="Activity Graph" />
-</p>
 
 <p align="center">
   <img src="github-metrics.svg" alt="Detailed GitHub Metrics" width="100%" />
