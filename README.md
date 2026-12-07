@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6c63ff,100:38bdf8&height=170&section=header&text=Ethan&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%C2%B7%20Mobile%20%C2%B7%20Systems%20Developer&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6c63ff,100:38bdf8&height=180&section=header&text=Ethan&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%C2%B7%20Mobile%20%C2%B7%20Systems%20Developer&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
 </p>
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1000&color=6C63FF&center=true&vCenter=true&width=620&lines=Building+web+platforms%2C+mobile+apps+%26+tools;Focused+on+clean+UI+and+practical+software" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Building+fast%2C+practical+web+%26+mobile+software;Designing+clean+interfaces+and+automation+tools;Tinkering+with+systems%2C+performance+%26+browser+games" alt="Typing SVG" />
   </a>
 </p>
 
@@ -16,22 +16,34 @@
 
 ---
 
-### 🧑‍💻 About
+### 🧑‍💻 About Me
 
-Developer building software across web, mobile, and desktop.
+Hey, I'm **Ethan** — a software developer focused on building fast, reliable applications across **web**, **mobile**, and **desktop**. I care about clean interfaces, pragmatic architecture, and shipping tools that actually solve everyday problems without unnecessary bloat.
 
-| Focus | Stack |
-| :--- | :--- |
-| 🌐 **Web** | Vue, JavaScript/TypeScript, PHP/Laravel |
-| 📱 **Mobile & Desktop** | Dart/Flutter, Python, C#, PowerShell |
-| 🎮 **Interactive** | Browser apps, Canvas/Three.js, lightweight tooling |
+- 🏗️ **Full-Stack Mindset** — Comfortable working end-to-end, from designing responsive frontends and state flows to structuring backend APIs and relational databases.
+- ⚙️ **Automation & Tooling** — I like turning repetitive workflows into lightweight scripts, desktop utilities, and developer tools that stay out of your way.
+- ⚡ **Performance First** — Passionate about system optimization, snappy UI interactions, and keeping software lean and responsive.
+- 🎮 **Creative Side Projects** — Outside of core apps, I build browser-based incremental games, interactive simulations, and experimental UI concepts.
 
 ---
 
-### 🚀 Featured
+### 🔧 What I Build
 
-- [**Go-on Tech**](https://go-ontech.vercel.app/) — Modern Point of Sale (POS) platform.
-- [**pptx-viewer**](https://github.com/isanthetroller/pptx-viewer) — Interactive presentation viewer built with Vue and Vite.
+| Domain | Focus & Capabilities |
+| :--- | :--- |
+| 🌐 **Full-Stack Web Platforms** | End-to-end web apps, dashboards, POS platforms, and RESTful backends using **Vue**, **JavaScript/TypeScript**, and **PHP/Laravel** |
+| 📱 **Cross-Platform Mobile** | Smooth, responsive mobile interfaces and companion apps built with **Dart** and **Flutter** |
+| 🖥️ **Desktop & System Utilities** | Lightweight Windows utilities, workflow automation, and local tooling written in **Python**, **C#**, and **PowerShell** |
+| 🎮 **Interactive & Browser Games** | Progression systems, Canvas/Three.js visualizations, and interactive document/presentation tools |
+
+---
+
+### 🚀 Featured Work
+
+- [**Go-on Tech**](https://go-ontech.vercel.app/) — A modern Point of Sale (POS) platform designed for clean workflows, fast checkout interactions, and reliable day-to-day operations.
+- [**pptx-viewer**](https://github.com/isanthetroller/pptx-viewer) — An open-source interactive presentation viewer built with **Vue** and **Vite**, focused on smooth rendering and clean layout controls.
+- **Automation & System Tools** — Ongoing private work on desktop automation scripts, lightweight Windows utilities, and developer productivity helpers.
+- **Browser Games & Experiments** — Long-form incremental progression systems and interactive web prototypes built in vanilla JS and modern frontend stacks.
 
 ---
 
@@ -51,7 +63,7 @@ Developer building software across web, mobile, and desktop.
     </td>
   </tr>
   <tr>
-    <td align="center"><strong>Tools</strong></td>
+    <td align="center"><strong>Tools & Platforms</strong></td>
     <td>
       <img src="https://skillicons.dev/icons?i=git,github,githubactions,mysql,vscode,linux&theme=dark" alt="Tools" />
     </td>
